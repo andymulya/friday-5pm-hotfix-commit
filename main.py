@@ -1,13 +1,14 @@
-"""Revert the 4:52 Double Charge — one line for make.fun bounty u-cukimbekk-friday-5-pm-hotfix-the-sharpest-one-line-c23aa1b1.
+"""Revert the 4:52 Double Charge — a hotfix commit line for make.fun.
 
-Standard library only. Fully deterministic: the same bytes on every run.
-A plausible commit subject naming what broke and the fix; the wit is the 4:52 timestamp, no bolted-on pun.
+Standard library only, fully deterministic. A plausible commit subject
+naming what broke and the fix; the wit is the 4:52 timestamp itself,
+with no bolted-on pun.
 """
 
 import os
 from pathlib import Path
 
-LINE = 'fix(payments): revert 4:52 change that charged every card twice'
+LINE = "fix(payments): revert 4:52 change that charged every card twice"
 MAX_CHARS = 100
 
 
