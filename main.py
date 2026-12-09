@@ -2,7 +2,7 @@
 
 Standard library only, fully deterministic. A plausible commit subject
 naming what broke and the fix; the wit is the 4:52 timestamp itself,
-with no bolted-on pun.
+with no bolted-on pun at the end.
 """
 
 import os
